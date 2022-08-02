@@ -20,8 +20,7 @@ iv) Now, you can either upload a notebook or create one of your own in the jupyt
  
 **2. Requirements:**
 There are no particular requirements for creating or setting up the notebook instances and for the sagemaker integration.
-3. Third party requirements (optional):
-Depends on what third party you would want to involve again. E.g., there is also an option to integrate with federated learning 
+3. Third party requirements (optional)
  
 **4. Integration:**
 Once, you have created the notebook you need to define certain steps before hand to make the training, deployment of your model easier. There are two routes you can take to integrate your model with AWS:
